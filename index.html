@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <title>OwnerKas Pro — Kendali Keuangan Usaha</title>
 <link rel="icon" href="assets/favicon.ico" sizes="32x32">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="OwnerKas Pro">
@@ -67,7 +67,7 @@ nav.tabs button.on{color:var(--p);font-weight:700}
 </head>
 <body>
 <header class="top"><div class="row">
-  <div class="row" style="gap:10px;min-width:0"><img src="assets/icon.svg" alt="" width="36" height="36" style="border-radius:9px;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.35)"><div class="brand">OwnerKas Pro<small id="bizName">Uang usaha tercatat, owner tetap pegang kendali</small></div></div>
+  <div class="row" style="gap:10px;min-width:0"><img src="assets/icon-192.png" alt="" width="38" height="38" style="border-radius:10px;flex:none;background:#fff"><div class="brand">OwnerKas Pro<small id="bizName">Kelola keuangan, jaga dari kebocoran</small></div></div>
   <div class="row"><span id="whoami" class="muted" style="color:#dbe6ff"></span><button id="btnOut" class="btn sm sec hide" onclick="logout()">Keluar</button></div>
 </div></header>
 
@@ -132,7 +132,8 @@ function readPay(prefix){const m=$('#'+prefix+'Met').value;const a=(m==='tunai'|
 /* ---------- AUTH ---------- */
 function viewAuth(mode='login'){
   $('#tabs').classList.add('hide');$('#btnOut').classList.add('hide');$('#whoami').textContent='';
-  $('#app').innerHTML=`<div class="card" style="margin-top:24px">
+  $('#app').innerHTML=`<div style="text-align:center;margin-top:18px"><img src="assets/emblem.png" alt="Logo OwnerKas Pro" width="200" height="147" style="max-width:60%;height:auto"><div style="font-weight:800;font-size:22px;color:var(--p);margin-top:4px">OwnerKas Pro</div><div class="muted">Kelola keuangan, jaga dari kebocoran</div></div>
+  <div class="card" style="margin-top:12px">
   <h2>${mode==='login'?'Masuk ke OwnerKas Pro':'Daftar akun baru'}</h2>
   <p class="muted">${mode==='login'?'Owner dan karyawan masuk lewat halaman yang sama.':'Owner: daftar lalu masukkan kode aktivasi dari email pembelian. Karyawan: daftar lalu masukkan kode usaha dari owner.'}</p>
   <label>Email</label><input id="aEmail" type="email" autocomplete="email" placeholder="nama@email.com">
